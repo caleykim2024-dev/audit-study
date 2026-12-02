@@ -2,7 +2,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-26",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음 설명에 가장 적절한 설계 원칙은? [지문] 단위 테스트를 수행할 때 테스트 대상 클래스를 변경하지 않고도 대상 클래스의 환경을 테스트가 용이하도록 통제 가능한 환경으로 변경할 수 있는 설계가 되어야 한다.",
+    "question": "다음 설명에 가장 적절한 설계 원칙은?",
+    "given": "[지문] 단위 테스트를 수행할 때 테스트 대상 클래스를 변경하지 않고도 대상 클래스의 환경을 테스트가 용이하도록 통제 가능한 환경으로 변경할 수 있는 설계가 되어야 한다.",
     "choices": [
       "SRP(Single Responsibility Principle)",
       "OCP(Open Closed Principle)",
@@ -15,7 +16,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-27",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음 상황에 적용하기에 가장 적절한 디자인 패턴은? [지문] · 장기 게임 프로그램에서 사용자의 선택에 맞추어 특정 루틴의 레벨을 간단하게 교체할 수 있다. · 메모리가 적은 환경에서는 느리지만 메모리를 절약하는 알고리즘을, 메모리가 많은 환경에서는 빠르지만 메모리를 많이 쓰는 알고리즘을 사용한다. · 스프레드시트 디버그 판에서 '버그가 있을지 모르는 고속 알고리즘'과 '저속이지만 확실한 알고리즘'을 준비해 전자를 후자로 검산한다.",
+    "question": "다음 상황에 적용하기에 가장 적절한 디자인 패턴은?",
+    "given": "[지문] · 장기 게임 프로그램에서 사용자의 선택에 맞추어 특정 루틴의 레벨을 간단하게 교체할 수 있다. · 메모리가 적은 환경에서는 느리지만 메모리를 절약하는 알고리즘을, 메모리가 많은 환경에서는 빠르지만 메모리를 많이 쓰는 알고리즘을 사용한다. · 스프레드시트 디버그 판에서 '버그가 있을지 모르는 고속 알고리즘'과 '저속이지만 확실한 알고리즘'을 준비해 전자를 후자로 검산한다.",
     "choices": [
       "strategy 패턴",
       "observer 패턴",
@@ -36,12 +38,13 @@
       "코드에서 문제를 발견하면 원래의 개발자가 아니라도 문제를 직접 수정할 수 있다."
     ],
     "answer": 4,
-    "explanation": "애자일의 품질 관리는 문서와 공식 절차가 아니라 팀의 일상적 실천(페어 프로그래밍, 지속적 통합, 테스트 자동화, 공동 코드 소유)에 의존한다. ④는 XP의 '공동 소유권(collective ownership)'을 정확히 서술한 것으로, 누구든 어떤 코드라도 고칠 수 있게 해 품질 문제를 즉시 해결한다. ①·②·③은 모두 계획 기반·문서 기반의 전통적 품질관리 방식이므로 애자일의 설명으로 적절하지 않다."
+    "explanation": "애자일의 품질 관리는 문서와 공식 절차가 아니라 팀의 일상적 실천(페어 프로그래밍, 지속적 통합, 테스트 자동화, 공동 코드 소유)에 의존한다.\n④는 XP의 '공동 소유권(collective ownership)'을 정확히 서술한 것으로, 누구든 어떤 코드라도 고칠 수 있게 해 품질 문제를 즉시 해결한다. ①·②·③은 모두 계획 기반·문서 기반의 전통적 품질관리 방식이므로 애자일의 설명으로 적절하지 않다."
   },
   {
     "id": "2021년 제22회 소프트웨어 공학-29",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음 테스트 커버리지(test coverage)에 대한 설명 중에서 올바른 것만으로 묶인 것은?\n\n가. 결정 커버리지를 100% 만족하면 문장 커버리지를 100% 만족한다.\n나. 결정/조건 커버리지를 100% 만족하면 결정 커버리지를 100% 만족한다.\n다. 조건 커버리지를 100% 만족하면 결정 커버리지를 100% 만족한다.\n라. 결정/조건 커버리지를 100% 만족하면 조건 커버리지를 100% 만족한다.",
+    "question": "다음 테스트 커버리지(test coverage)에 대한 설명 중에서 올바른 것만으로 묶인 것은?",
+    "given": "가. 결정 커버리지를 100% 만족하면 문장 커버리지를 100% 만족한다.\n나. 결정/조건 커버리지를 100% 만족하면 결정 커버리지를 100% 만족한다.\n다. 조건 커버리지를 100% 만족하면 결정 커버리지를 100% 만족한다.\n라. 결정/조건 커버리지를 100% 만족하면 조건 커버리지를 100% 만족한다.",
     "choices": [
       "가, 다",
       "가, 나, 다",
@@ -67,7 +70,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-31",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음 클래스 다이어그램이 나타내는 디자인 패턴으로 가장 적절한 것은? ※ 원본 PDF의 클래스 다이어그램을 함께 볼 것",
+    "question": "다음 클래스 다이어그램이 나타내는 디자인 패턴으로 가장 적절한 것은?",
+    "given": "※ 원본 PDF의 클래스 다이어그램을 함께 볼 것",
     "choices": [
       "bridge 패턴",
       "decorator 패턴",
@@ -80,7 +84,9 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-32",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음은 Java 프로그램의 코드 일부분을 보여준다. 이 프로그램을 컴파일할 때 (가) ~ (라) 라인 중에서 컴파일 오류가 발생하지 않는 부분(라인)들만으로 가장 적절하게 묶인 것은? [코드] public class Test { private int a = 0; private static count = 0; public int getA() { return a; } public static int getCount() { return count; } public static void test() { int sum = 0; sum = a; // (가) sum += count; // (나) System.out.println(getA()); // (다) System.out.println(getCount()); // (라) } }",
+    "question": "다음은 Java 프로그램의 코드 일부분을 보여준다. 이 프로그램을 컴파일할 때 (가) ~ (라) 라인 중에서 컴파일 오류가 발생하지 않는 부분(라인)들만으로 가장 적절하게 묶인 것은?",
+    "given": "public class Test {\n  private int a = 0;\n  private static count = 0;\n  public int getA() {\n    return a;\n  }\n  public static int getCount() {\n    return count;\n  }\n  public static void test() {\n    int sum = 0;\n    sum = a; // (가)\n    sum += count; // (나)\n    System.out.println(getA()); // (다)\n    System.out.println(getCount()); // (라)\n  }\n}",
+    "givenFormat": "code",
     "choices": [
       "가, 다",
       "나, 라",
@@ -93,7 +99,7 @@
       3,
       4
     ],
-    "explanation": "출제 의도는 \"static 메서드에서는 static 멤버만 쓸 수 있다\"였다. test()가 static이므로 인스턴스 필드를 쓰는 (가)와 인스턴스 메서드를 호출하는 (다)는 오류이고, static인 count와 getCount()를 쓰는 (나)·(라)는 정상이므로 의도된 답은 ②였다. 그러나 `private static count = 0;` 줄에 자료형(int)이 빠져 있어 이 선언 자체가 컴파일 오류이고, 그 결과 count와 getCount()에 관련된 (나)·(라)도 성립하지 않는다. 문제의 전제가 무너져 정답을 하나로 확정할 수 없으므로 전항정답으로 처리되었다."
+    "explanation": "이 문항은 모든 보기를 정답으로 등록한 문항이다. 제시된 코드의 count 선언에는 자료형이 빠져 있으므로 프로그램 전체는 그대로 컴파일되지 않는다. 아래의 보기 분석은 선언을 `private static int count = 0;`으로 고쳤다고 가정했을 때의 출제 의도를 설명한다.\nstatic 메서드 test()는 특정 객체에 속하지 않는다. 따라서 객체 참조 없이 인스턴스 필드 a나 인스턴스 메서드 getA()를 직접 사용할 수 없다. 반면 클래스의 static 멤버인 count와 getCount()는 직접 사용할 수 있다.\n(가) `sum = a;`: a는 인스턴스 필드이므로 static 메서드에서 객체 없이 접근하면 오류다.\n(나) `sum += count;`: count를 static int로 선언했다고 가정하면 정상이다.\n(다) `getA()`: getA()는 인스턴스 메서드이므로 static 메서드에서 객체 없이 호출하면 오류다.\n(라) `getCount()`: static 메서드이므로 static 메서드에서 직접 호출할 수 있다. 원본에서 getCount()의 본문에 있는 count 참조에는 선언 오류의 영향이 있지만, 호출 자체가 인스턴스 메서드 호출처럼 잘못된 것은 아니다.\n① 가·다는 둘 다 객체 없이 사용할 수 없다.\n② 선언을 static int로 수정하면 나·라가 오류 없이 사용되어 출제 의도에 부합한다.\n③ 가·다는 인스턴스 멤버라 오류가 발생한다.\n④ 가·다는 인스턴스 멤버라 오류가 발생한다.\n주의: 원본의 누락된 자료형을 임의로 고친 결과와 실제 제시된 코드를 구분해서 읽는다."
   },
   {
     "id": "2021년 제22회 소프트웨어 공학-33",
@@ -106,7 +112,7 @@
       "SOAP 기반 웹 서비스는 리소스 지향적인데 반해, RESTful 웹 서비스는 RPC 메커니즘의 서비스 지향적이다."
     ],
     "answer": 2,
-    "explanation": "SOAP은 SOAP Envelope라는 XML 봉투로 요청과 응답을 주고받으므로 형식이 XML로 고정되고, REST는 JSON·XML·텍스트 등 표현 형식을 자유롭게 고를 수 있다. 나머지는 모두 SOAP과 REST의 주어를 바꿔치기했다. ①은 구현이 쉬운 쪽이 REST이고, ③의 WS-Reliability·WS-Transaction 같은 WS-* 표준은 SOAP 진영의 것이며, ④는 리소스 지향이 REST, RPC 성격이 SOAP이다."
+    "explanation": "SOAP은 SOAP Envelope라는 XML 봉투로 요청과 응답을 주고받으므로 형식이 XML로 고정되고, REST는 JSON·XML·텍스트 등 표현 형식을 자유롭게 고를 수 있다. 나머지는 모두 SOAP과 REST의 주어를 바꿔치기했다.\n①은 구현이 쉬운 쪽이 REST이고, ③의 WS-Reliability·WS-Transaction 같은 WS-* 표준은 SOAP 진영의 것이며, ④는 리소스 지향이 REST, RPC 성격이 SOAP이다."
   },
   {
     "id": "2021년 제22회 소프트웨어 공학-34",
@@ -124,7 +130,9 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-35",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음의 소스 코드 변경을 잘 설명하고 있는 리팩토링(refactoring) 방법으로 가장 적절한 것은? [변경전] int getRating() { return (moreThanFiveLateDeliveries()) ? 2 : 1; } boolean moreThanFiveLateDeliveries() { return _numberOfLateDeliveries > 5; } [변경후] int getRating() { return (_numberOfLateDeliveries > 5) ? 2 : 1; }",
+    "question": "다음의 소스 코드 변경을 잘 설명하고 있는 리팩토링(refactoring) 방법으로 가장 적절한 것은?",
+    "given": "[변경전]\nint getRating() {\n  return (moreThanFiveLateDeliveries()) ? 2 : 1;\n}\nboolean moreThanFiveLateDeliveries() {\n  return _numberOfLateDeliveries \u003e 5;\n}\n[변경후]\nint getRating() {\n  return (_numberOfLateDeliveries \u003e 5) ? 2 : 1;\n}",
+    "givenFormat": "code",
     "choices": [
       "inline method",
       "extract method",
@@ -137,7 +145,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-36",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음은 특정 함수의 응집도(cohesion)들을 설명하고 있다. 좋은 응집도에서 나쁜 응집도 순으로 순차적으로 배치한 것 중에서 가장 적절한 것은?\n\n가. 서로 연관성이 없는 기능들을 묶어 놓았다.\n나. 두 개의 기능을 구현한 함수로 동일한 속성(attribute)을 사용하는 기능을 묶어 놓았다.\n다. 초기화 함수와 같이 시간적으로 연관이 있는 기능들을 묶어 놓았다.\n라. 두 개의 기능을 구현한 함수로 하나의 기능의 결과가 다른 기능의 입력으로 사용된다.\n마. 하나의 문제를 수행하는 기능을 구현한 함수이다.",
+    "question": "다음은 특정 함수의 응집도(cohesion)들을 설명하고 있다. 좋은 응집도에서 나쁜 응집도 순으로 순차적으로 배치한 것 중에서 가장 적절한 것은?",
+    "given": "가. 서로 연관성이 없는 기능들을 묶어 놓았다.\n나. 두 개의 기능을 구현한 함수로 동일한 속성(attribute)을 사용하는 기능을 묶어 놓았다.\n다. 초기화 함수와 같이 시간적으로 연관이 있는 기능들을 묶어 놓았다.\n라. 두 개의 기능을 구현한 함수로 하나의 기능의 결과가 다른 기능의 입력으로 사용된다.\n마. 하나의 문제를 수행하는 기능을 구현한 함수이다.",
     "choices": [
       "마 – 라 – 나 – 다 - 가",
       "마 - 나 - 라 - 다 - 가",
@@ -145,12 +154,13 @@
       "마 - 나 - 다 - 라 - 가"
     ],
     "answer": 1,
-    "explanation": "응집도는 좋은 순서로 기능적 > 순차적 > 교환적(통신적) > 절차적 > 시간적 > 논리적 > 우연적이다. 보기를 대응시키면 마는 하나의 문제만 수행하므로 기능적, 라는 앞 기능의 출력이 뒤 기능의 입력이 되므로 순차적, 나는 같은 자료를 사용하는 기능을 묶었으므로 교환적, 다는 초기화처럼 같은 시점에 수행되는 것을 묶었으므로 시간적, 가는 연관이 없으므로 우연적이다. 따라서 마-라-나-다-가 순이다."
+    "explanation": "정답 ① 마–라–나–다–가. 응집도는 한 모듈 내부의 기능들이 하나의 목적을 위해 얼마나 밀접하게 관련되는지를 나타내며, 일반적으로 높을수록 좋다. 좋은 순서는 기능적 > 순차적 > 교환적(통신적) > 절차적 > 시간적 > 논리적 > 우연적이다.\n마: 하나의 문제를 수행하므로 기능적 응집도다. 라: 한 기능의 결과가 다른 기능의 입력이 되므로 순차적 응집도다. 나: 같은 자료를 사용하는 기능을 묶으므로 교환적 응집도다. 다: 초기화처럼 같은 시점에 수행되는 기능을 묶으므로 시간적 응집도다. 가: 서로 관련 없는 기능을 묶으므로 우연적 응집도다.\n결합도는 서로 다른 모듈이 얼마나 의존하는지를 나타낸다. 한 모듈이 바뀔 때 다른 모듈도 수정해야 할 가능성이 커질 수 있으므로 일반적으로 낮은 결합도를 지향한다. 응집도는 ‘모듈 내부’, 결합도는 ‘모듈 사이’를 살펴본다.\n결합도를 낮은 쪽에서 높은 쪽으로 나열하면 자료 → 스탬프 → 제어 → 외부 → 공통 → 내용 결합도다. 분류와 외부 결합도의 정의는 교재에 따라 조금씩 다를 수 있다.\n자료 결합도(data): 필요한 값만 매개변수로 전달한다. 예를 들어 가격과 수량을 넘겨 합계를 계산한다.\n스탬프 결합도(stamp): 자료구조 전체를 전달하지만 받는 쪽이 그중 일부만 사용한다. 예를 들어 이름만 필요한 함수에 고객 정보 전체를 넘긴다.\n제어 결합도(control): 처리 방법을 결정하는 플래그 등을 전달해 다른 모듈의 내부 흐름을 제어한다. 예를 들어 mode 값으로 처리 분기를 고른다.\n외부 결합도(external): 여러 모듈이 외부에서 정한 데이터 형식·통신 규약·장치 등에 의존한다. 예를 들어 같은 외부 장치의 인터페이스에 맞춰야 한다.\n공통 결합도(common): 여러 모듈이 같은 전역 데이터 영역을 공유한다. 한 모듈의 변경이 다른 모듈에 영향을 줄 수 있다.\n내용 결합도(content): 한 모듈이 다른 모듈의 내부 데이터나 코드에 직접 접근하거나 변경한다. 내부 구현을 바꾸면 의존하는 모듈에도 영향이 크다.\n암기: ‘자–스–제–외–공–내’ 순서로 갈수록 일반적으로 결합도가 높아진다. 목표는 높은 응집도와 낮은 결합도다."
   },
   {
     "id": "2021년 제22회 소프트웨어 공학-37",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음에서 설명하는 요구사항 도출 기법으로 가장 적절한 것은? [지문] 사용자들의 동작 프로세스를 이해하고 이를 지원하는 소프트웨어의 요구사항을 얻기 위해 사용하는 관찰 기법이다. 분석가는 사용자의 일상 업무를 관찰하고 사용자들의 실제 작업을 기록한다. 사람들이 실제 일하는 방식을 반영하는 기법으로 잘 드러나지 않는 요구사항을 발견하는 데 도움을 준다.",
+    "question": "다음에서 설명하는 요구사항 도출 기법으로 가장 적절한 것은?",
+    "given": "[지문] 사용자들의 동작 프로세스를 이해하고 이를 지원하는 소프트웨어의 요구사항을 얻기 위해 사용하는 관찰 기법이다. 분석가는 사용자의 일상 업무를 관찰하고 사용자들의 실제 작업을 기록한다. 사람들이 실제 일하는 방식을 반영하는 기법으로 잘 드러나지 않는 요구사항을 발견하는 데 도움을 준다.",
     "choices": [
       "인터뷰(interview)",
       "사용자 스토리(user story)",
@@ -176,7 +186,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-39",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음에서 설명하는 UML 상태머신 다이어그램의 (가) 위치에 나타낼 표기법으로 가장 적절한 것은? [지문] trigger 이벤트가 발생하였을 때 guard 조건이 만족하면 전이가 일어나는데, 전이하면서 effect를 수행한다.",
+    "question": "다음에서 설명하는 UML 상태머신 다이어그램의 (가) 위치에 나타낼 표기법으로 가장 적절한 것은?",
+    "given": "[지문] trigger 이벤트가 발생하였을 때 guard 조건이 만족하면 전이가 일어나는데, 전이하면서 effect를 수행한다.",
     "choices": [
       "trigger [guard] effect",
       "trigger [guard] / effect",
@@ -202,7 +213,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-41",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "문제를 일으킬 가능성 때문에 리팩토링이 필요한 코드는 '악취(bad smell)'가 있다고 표현한다. 다음 설명에 가장 적절한 코드 악취는? [지문] · 변경을 할 때마다 많은 클래스를 조금씩 수정해야 한다. · 변경해야 할 것이 여러 군데 널려 있기 때문에 찾기도 어렵고 변경해야 할 중요한 사항을 놓치기도 쉽다.",
+    "question": "문제를 일으킬 가능성 때문에 리팩토링이 필요한 코드는 '악취(bad smell)'가 있다고 표현한다. 다음 설명에 가장 적절한 코드 악취는?",
+    "given": "[지문] · 변경을 할 때마다 많은 클래스를 조금씩 수정해야 한다. · 변경해야 할 것이 여러 군데 널려 있기 때문에 찾기도 어렵고 변경해야 할 중요한 사항을 놓치기도 쉽다.",
     "choices": [
       "기능에 대한 욕심(feature envy)",
       "데이터 덩어리(data clump)",
@@ -215,7 +227,9 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-42",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음은 UML로 작성한 클래스 다이어그램과 이에 해당하는 Java 코드의 일부를 나타낸 것이다. 가장 적절하지 않은 것은? [코드] (가) public class Car { private Tire myTires[4]; } (나) interface Drive { ... } public class NextGenDrive extends Drive { ... } (다) public abstract class Door { private int status; public abstract void lock(); public abstract void unlock(); } (라) public class Car { public class Engine { ... } }",
+    "question": "다음은 UML로 작성한 클래스 다이어그램과 이에 해당하는 Java 코드의 일부를 나타낸 것이다. 가장 적절하지 않은 것은?",
+    "given": "(가) public class Car {\n  private Tire myTires[4];\n}\n(나) interface Drive { ... }\npublic class NextGenDrive extends Drive { ... }\n(다) public abstract class Door {\n  private int status;\n  public abstract void lock();\n  public abstract void unlock();\n}\n(라) public class Car {\n  public class Engine { ... }\n}",
+    "givenFormat": "code",
     "choices": [
       "가",
       "나",
@@ -228,20 +242,23 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-43",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음의 소스 코드와 관련성이 가장 깊은 feature diagram은? [코드] void f(int x) { printf(\"%d\\n\", x); #if defined(Feature1) g1(x); #if defined(Feature2) g2(x); #else g3(x); #endif #endif } ※ 보기 ①~④는 그림입니다. 원본 PDF를 함께 볼 것",
+    "question": "다음의 소스 코드와 관련성이 가장 깊은 feature diagram은?",
+    "given": "void f(int x) {\n  printf(\"%d\\n\", x);\n  #if defined(Feature1)\n  g1(x);\n  #if defined(Feature2)\n  g2(x);\n  #else\n  g3(x);\n  #endif\n  #endif\n}",
+    "givenFormat": "code",
     "choices": [
-      "① 그림 보기 (원본 PDF 참조)",
-      "② 그림 보기 (원본 PDF 참조)",
-      "③ 그림 보기 (원본 PDF 참조)",
-      "④ 그림 보기 (원본 PDF 참조)"
+      "① 그림",
+      "② 그림",
+      "③ 그림",
+      "④ 그림"
     ],
     "answer": 4,
-    "explanation": "코드의 전처리기 구조를 그대로 트리로 옮기면 된다. 바깥 `#if defined(Feature1)`은 Feature1이 있을 수도 없을 수도 있다는 뜻이므로 루트 아래의 '선택적(optional)' 자식이다. 그리고 Feature2에 대한 `#if ~ #else`는 Feature2가 선택되면 g2, 아니면 g3가 반드시 하나만 수행된다는 뜻이므로 배타적 선택(alternative, XOR) 관계다. 중요한 것은 이 XOR 묶음이 바깥 #if 안에 중첩되어 있다는 점으로, Feature1이 선택되어야만 하위 선택이 의미를 갖는 부모-자식 계층이 된다."
+    "explanation": "정답 ④. 이 문제의 그림에서 부모 f와 자식 g1 사이의 원은 g1이 필수인지 선택인지를, g1 아래 g2·g3를 잇는 부채꼴은 두 자식 중 선택하는 방식을 나타낸다.\n채워진 원(●): 부모 기능 f를 선택하면 자식 g1을 반드시 선택하는 필수 관계다. 빈 원(○): f를 선택해도 g1을 선택할 수도, 선택하지 않을 수도 있는 선택 관계다.\n채워진 부채꼴: g1이 선택되면 g2와 g3 중 하나 이상을 선택하는 OR 관계다. 둘 다 선택할 수도 있다. 빈 부채꼴: g1이 선택되면 g2와 g3 중 정확히 하나를 선택하는 대안(XOR) 관계다.\n① 채워진 원 + 채워진 부채꼴: g1은 필수이고, g2·g3는 하나 이상 선택한다. 둘 다 선택할 수 있어 코드의 #if–#else와 다르다.\n② 채워진 원 + 빈 부채꼴: g1은 필수이고, g2·g3 중 정확히 하나를 선택한다. 코드에서 Feature1은 정의되지 않을 수도 있으므로 g1이 필수라는 점이 맞지 않는다.\n③ 빈 원 + 채워진 부채꼴: g1은 선택이고, g1이 선택되면 g2·g3 중 하나 이상을 선택한다. 둘 다 선택할 수 있다는 점이 #if–#else와 다르다.\n④ 빈 원 + 빈 부채꼴: g1은 선택이고, g1이 선택된 경우 g2·g3 중 정확히 하나를 선택한다. 코드의 중첩 조건에 부합한다.\n코드에서 Feature1이 정의되지 않으면 g1·g2·g3 모두 실행되지 않는다. Feature1이 정의되면 g1이 실행되고, 그 안에서 Feature2가 정의되면 g2, 정의되지 않으면 g3가 실행된다. 따라서 g1을 선택한 경우에만 g2와 g3의 선택이 의미가 있다."
   },
   {
     "id": "2021년 제22회 소프트웨어 공학-44",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "ISO/IEC/IEEE 29119에서는 combinatorial test techniques으로서 all combination testing, pair-wise testing, each choice testing, base choice testing이 제시되고 있다. 다음의 문제에 대하여 가장 많은 수의 테스트케이스를 생성하는 기법과 가장 작은 수의 테스트케이스를 생성하는 기법으로 가장 적절하게 묶인 것은? · 여행 목적지: 서울, 부산, 강릉 (3개) · 여행 방법: 자가용, 기차, 택시 (3개) · 숙박 유형: 고급호텔, 보통호텔 (2개)",
+    "question": "ISO/IEC/IEEE 29119에서는 combinatorial test techniques으로서 all combination testing, pair-wise testing, each choice testing, base choice testing이 제시되고 있다. 다음의 문제에 대하여 가장 많은 수의 테스트케이스를 생성하는 기법과 가장 작은 수의 테스트케이스를 생성하는 기법으로 가장 적절하게 묶인 것은?",
+    "given": "· 여행 목적지: 서울, 부산, 강릉 (3개) · 여행 방법: 자가용, 기차, 택시 (3개) · 숙박 유형: 고급호텔, 보통호텔 (2개)",
     "choices": [
       "all combination testing, each choice testing",
       "all combination testing, base choice testing",
@@ -254,15 +271,17 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-45",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음의 Java 소스 코드에 대하여 가장 적절한 클래스 다이어그램은? [코드] public class Rectangle { private int width, height; private int area; private static int count; public Rectangle(int w, int h) { setWidth(w); setHeight(h); count++; } public void setWidth(int w) { this.width = w; area = width * height; } public void setHeight(int h) { this.height = h; area = width * height; } } ※ 보기 ①~④는 그림입니다. 원본 PDF를 함께 볼 것",
+    "question": "다음의 Java 소스 코드에 대하여 가장 적절한 클래스 다이어그램은?",
+    "given": "public class Rectangle {\n  private int width, height;\n  private int area;\n  private static int count;\n  public Rectangle(int w, int h) {\n    setWidth(w);\n    setHeight(h);\n    count++;\n  }\n  public void setWidth(int w) {\n    this.width = w;\n    area = width * height;\n  }\n  public void setHeight(int h) {\n    this.height = h;\n    area = width * height;\n  }\n}",
+    "givenFormat": "code",
     "choices": [
-      "① 그림 보기 (원본 PDF 참조)",
-      "② 그림 보기 (원본 PDF 참조)",
-      "③ 그림 보기 (원본 PDF 참조)",
-      "④ 그림 보기 (원본 PDF 참조)"
+      "① 그림",
+      "② 그림",
+      "③ 그림",
+      "④ 그림"
     ],
     "answer": 2,
-    "explanation": "이 문제의 판별 포인트는 static 멤버의 표기법이다. UML에서 정적(static) 속성과 정적 연산은 '밑줄'로 표시하므로, count에만 밑줄이 그어진 다이어그램이 정답이다. 나머지 width·height·area는 인스턴스 속성이라 밑줄이 없고, 모두 private이므로 앞에 -(마이너스)가, public인 생성자와 setter에는 +(플러스)가 붙어야 한다."
+    "explanation": "정답 ②. 두 가지 표기를 함께 확인해야 한다. `area`는 width와 height로부터 계산되는 속성이므로 이름 앞에 `/`를 붙여 파생 속성으로 표시한다. `count`는 `private static int count`로 선언된 클래스 속성이므로 이름과 타입에 밑줄을 긋는다.\n① count의 밑줄은 맞지만 area 앞에 `/`가 없어 area가 파생 속성임을 표시하지 않았다. 따라서 ②가 코드의 의미를 더 잘 나타낸다.\n② `/area: int`로 파생 속성을, count 밑줄로 static 속성을 모두 표시한다.\n③ area의 파생 표시와 count의 static 밑줄이 모두 없다.\n④ `/area: int`는 맞지만 static인 count에 밑줄이 없다.\n`/area`의 슬래시는 다른 속성의 값으로부터 도출할 수 있다는 뜻이다. 이 코드에서는 setWidth와 setHeight가 호출될 때 `area = width * height`로 값을 계산한다. 파생 속성이라고 해서 Java 필드로 저장할 수 없는 것은 아니다.\n그림에는 `/count`가 아니라 밑줄 친 `count: int`가 있다. 밑줄은 static, 즉 각 객체별이 아니라 클래스에 속하는 속성이라는 표시다. 생성자에서 `count++`를 하므로 생성자 호출 때마다 공유 count가 증가한다. 속성 앞 `-`는 private, 생성자와 메서드 앞 `+`는 public을 뜻한다."
   },
   {
     "id": "2021년 제22회 소프트웨어 공학-46",
@@ -280,7 +299,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-47",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음은 '온라인쇼핑시스템'에 대한 요구사항들을 나열한 것이다. 이들 요구사항에 제시된 품질 속성 또는 세부 품질 속성으로 가장 적절한 것은?\n\n가. 동시에 최대 10만명의 사용자 접속을 수용해야 한다.\n나. 온라인 쇼핑에 필요한 모든 기능을 제공해야 한다.\n다. 계획된 정비 시간을 제외하면 1주일에 10분 이상 down되지 않아야 한다.\n라. 비정상적으로 접속이 종료된 후에, 로그인을 하면 기존 상품 조회 화면을 보여 준다.\n마. 온라인쇼핑시스템에 대한 테스트 기준 수립이 용이하고 테스트 수행이 용이해야 한다.",
+    "question": "다음은 '온라인쇼핑시스템'에 대한 요구사항들을 나열한 것이다. 이들 요구사항에 제시된 품질 속성 또는 세부 품질 속성으로 가장 적절한 것은?",
+    "given": "가. 동시에 최대 10만명의 사용자 접속을 수용해야 한다.\n나. 온라인 쇼핑에 필요한 모든 기능을 제공해야 한다.\n다. 계획된 정비 시간을 제외하면 1주일에 10분 이상 down되지 않아야 한다.\n라. 비정상적으로 접속이 종료된 후에, 로그인을 하면 기존 상품 조회 화면을 보여 준다.\n마. 온라인쇼핑시스템에 대한 테스트 기준 수립이 용이하고 테스트 수행이 용이해야 한다.",
     "choices": [
       "capacity, functional suitability, availability, maintainability",
       "performance efficiency, functional suitability, availability, testability",
@@ -288,12 +308,13 @@
       "performance efficiency, functional suitability, availability, testability, adaptability"
     ],
     "answer": 3,
-    "explanation": "다섯 개의 요구사항을 매핑하면 가는 수용 가능한 최대치이므로 capacity, 나는 필요한 기능을 모두 갖췄는지이므로 functional suitability(기능 완전성)다. 핵심은 다와 라를 어떻게 묶느냐인데, 다의 가용성(availability)과 라의 복구성(recoverability)은 둘 다 reliability의 세부 속성이므로 하나로 묶어 reliability가 된다. 마의 testability는 maintainability의 세부 속성이다. 따라서 capacity, functional suitability, reliability, maintainability인 ③이 맞다. ①·②·④는 다·라를 한쪽으로만 보거나 상위/하위 수준을 뒤섞었다."
+    "explanation": "정답 ③. 이 문항은 주특성과 그 아래 세부 특성을 함께 사용한다. 설명은 시험 당시의 ISO/IEC 25010:2011 제품 품질 모델을 기준으로 한다.\n가: 동시 접속 최대 10만 명은 용량성(capacity)이며 상위 특성은 성능 효율성(performance efficiency)이다.\n나: 필요한 기능을 모두 제공하는지는 기능 완전성(functional completeness)이며 상위 특성은 기능 적합성(functional suitability)이다.\n다: 정비 시간을 제외한 서비스 중단 허용 시간은 가용성(availability)이다. 라: 비정상 종료 후 이전 화면을 되찾는 것은 복구성(recoverability)이다. 둘 다 신뢰성(reliability)의 세부 특성이므로 ③은 신뢰성으로 함께 표현한다.\n마: 테스트 기준을 세우고 테스트하기 쉬운 정도는 시험성(testability)이며 상위 특성은 유지보수성(maintainability)이다.\n①·②는 가용성을 제시하지만 라의 복구성까지 포괄하지 못한다. ④도 가용성만 제시하고, 환경 변화에 맞춰 시스템을 옮기거나 조정하는 적응성(adaptability)은 주어진 요구사항과 맞지 않는다. 상위 특성과 세부 특성을 섞는 것 자체가 오류는 아니며, ③처럼 요구사항을 빠짐없이 포괄하는지가 판단 기준이다.\n2011년판 제품 품질의 주특성과 세부 특성:\n1. 기능 적합성: 기능 완전성(필요한 기능이 빠짐없이 있는가), 기능 정확성(올바른 결과를 내는가), 기능 적절성(목적 달성에 도움이 되는가).\n2. 성능 효율성: 시간 반응성(응답·처리 시간), 자원 이용성(CPU·메모리 등 사용량), 용량성(동시 사용자 수 등 최대 한도).\n3. 호환성: 공존성(같은 환경에서 다른 제품을 방해하지 않고 동작), 상호운용성(다른 시스템과 정보를 교환하고 활용).\n4. 사용성: 적절성 인지성(목적에 적합한지 알아보기 쉬움), 학습성, 운용성, 사용자 오류 방지, 사용자 인터페이스 심미성, 접근성.\n5. 신뢰성: 성숙성(정상 운영 시 신뢰성), 가용성, 결함 허용성(결함이 있어도 동작 유지), 복구성(중단 후 데이터와 상태 복원).\n6. 보안성: 기밀성, 무결성, 부인방지성, 책임추적성, 인증성.\n7. 유지보수성: 모듈성, 재사용성, 분석성, 수정성, 시험성.\n8. 이식성: 적응성, 설치성, 대체성.\n구분 팁: 가용성은 ‘필요할 때 사용할 수 있는가’, 복구성은 ‘중단된 뒤 되돌릴 수 있는가’, 시험성은 ‘시험하기 쉬운가’에 초점을 둔다. 2023년 개정판은 제품 품질 주특성이 9개이므로 판본을 혼동하지 않는다.\n2023년판의 9개 주특성:\n① 기능 적합성: 필요한 기능을 제공하고 정확한 결과를 내는 정도.\n② 성능 효율성: 응답·처리 시간과 자원 사용이 요구 수준에 맞는 정도.\n③ 호환성: 다른 제품과 공존하고 정보를 교환해 활용하는 정도.\n④ 상호작용 능력(interaction capability): 사용자가 인터페이스를 통해 정보를 주고받으며 작업을 수행할 수 있도록 지원하는 정도. 2011년판의 사용성을 대체한다.\n⑤ 신뢰성: 정해진 조건과 기간에 요구 기능을 수행하는 정도.\n⑥ 보안성: 정보와 시스템을 권한에 맞게 보호하고 공격에 대응하는 정도.\n⑦ 유지보수성: 결함 수정이나 개선 등 변경을 효과적·효율적으로 수행할 수 있는 정도.\n⑧ 유연성(flexibility): 환경·요구의 변화에 맞게 제품을 조정하거나 확장할 수 있는 정도. 2011년판의 이식성을 대체한다.\n⑨ 안전성(safety): 제품이 사람·재산·환경에 허용할 수 없는 피해 위험을 일으키지 않도록 하는 정도. 예: 오류가 나면 장비를 안전한 상태로 전환한다.\n개정 비교: 사용성은 상호작용 능력으로, 이식성은 유연성으로 바뀌고 안전성이 추가됐다. 세부 특성도 변경됐으므로 두 판본의 목록을 그대로 섞지 않는다."
   },
   {
     "id": "2021년 제22회 소프트웨어 공학-48",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "(가)의 클래스 다이어그램은 (나)의 클래스 다이어그램으로 개선이 되었다. 이 개선 과정에서 적용된 설계 원칙으로서 가장 적절한 것은? ※ 보기의 (가)·(나)는 그림입니다. 원본 PDF를 함께 볼 것",
+    "question": "(가)의 클래스 다이어그램은 (나)의 클래스 다이어그램으로 개선이 되었다. 이 개선 과정에서 적용된 설계 원칙으로서 가장 적절한 것은?",
+    "given": "※ 보기의 (가)·(나)는 그림입니다. 원본 PDF를 함께 볼 것",
     "choices": [
       "SRP(Single Responsibility Principle), DIP(Dependency Inversion Principle)",
       "SRP(Single Responsibility Principle), OCP(Open Closed Principle)",
@@ -306,7 +327,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-49",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "다음 시퀀스 다이어그램은 아키텍처 패턴의 개략적인 동작을 보여 준다. 이 패턴에 대한 설명으로서 가장 적절한 것은? ※ 원본 PDF의 시퀀스 다이어그램을 함께 볼 것",
+    "question": "다음 시퀀스 다이어그램은 아키텍처 패턴의 개략적인 동작을 보여 준다. 이 패턴에 대한 설명으로서 가장 적절한 것은?",
+    "given": "※ 원본 PDF의 시퀀스 다이어그램을 함께 볼 것",
     "choices": [
       "분산 애플리케이션을 개발할 때의 복잡도를 증가시킨다.",
       "동일한 환경에서의 서비스 실행을 지원한다.",
@@ -319,7 +341,8 @@
   {
     "id": "2021년 제22회 소프트웨어 공학-50",
     "deck": "2021년 제22회 소프트웨어 공학",
-    "question": "(가)의 클래스 다이어그램이 (나)의 클래스 다이어그램으로 개선이 되었다. 이때 적용된 리팩토링(refactoring)으로서 가장 적절한 것은? ※ 보기의 (가)·(나)는 그림입니다. 원본 PDF를 함께 볼 것",
+    "question": "(가)의 클래스 다이어그램이 (나)의 클래스 다이어그램으로 개선이 되었다. 이때 적용된 리팩토링(refactoring)으로서 가장 적절한 것은?",
+    "given": "※ 보기의 (가)·(나)는 그림입니다. 원본 PDF를 함께 볼 것",
     "choices": [
       "hide delegate",
       "remove middle man",
@@ -327,6 +350,6 @@
       "encapsulate downcast"
     ],
     "answer": 1,
-    "explanation": "클라이언트가 서버 객체를 거쳐 그 내부 객체(delegate)를 직접 호출하던 구조에서, 서버에 위임 메서드를 만들어 클라이언트가 delegate의 존재조차 모르게 감추는 리팩토링이 hide delegate다. 다이어그램에서는 클라이언트 → delegate로 향하던 의존 화살표가 사라지고 클라이언트 → 서버만 남는 모습으로 나타난다. 이는 \"직접 아는 객체에게만 말하라\"는 디미터 법칙을 따르는 개선이다. remove middle man은 위임만 하는 껍데기 메서드가 너무 많아졌을 때 이를 되돌리는 반대 방향의 리팩토링이다."
+    "explanation": "정답 ① hide delegate. 클라이언트가 서버 객체를 통해 그 내부의 위임 객체에 직접 접근하던 구조에서, 서버에 위임 메서드를 만들어 내부 객체를 감추는 방법이다. 예를 들어 `person.department.manager`처럼 부서를 거쳐 관리자에 접근하던 코드를 `person.manager`로 바꾸고, Person의 manager 메서드가 내부적으로 Department에 요청을 넘긴다. 클라이언트가 Department의 구조를 직접 알 필요가 없어지는 것이 핵심이다.\n① hide delegate: 중간 객체에 위임 메서드를 두어 클라이언트가 내부 객체를 직접 알지 않게 한다. 제시된 개선 방향에 해당한다.\n② remove middle man: 위임만 하는 중간 메서드가 지나치게 많을 때 이를 제거하고 클라이언트가 위임 대상에 직접 접근하게 한다. 예를 들어 `person.manager`를 `person.department.manager`로 바꾸는 것으로 ①과 반대 방향이다. 중간 메서드는 줄지만 클라이언트가 내부 객체에 더 의존하게 된다.\n③ rename method: 메서드의 목적이 드러나도록 이름을 바꾸고 호출부도 함께 수정한다. 예를 들어 `getVal()`을 `getPrice()`로 바꾸는 것이다. 이름을 명확하게 하는 방법이므로 객체 사이의 위임 관계를 감추는 변경과 다르다.\n④ encapsulate downcast: 호출하는 쪽에서 수행하던 하위 타입 변환을 결과를 제공하는 메서드 안으로 옮겨 호출자에게 감춘다. 예를 들어 호출부의 `(Employee) getPerson()`을 적절한 타입을 반환하는 `getEmployee()`로 감싸는 방식이다. 호출자마다 타입 변환을 반복하지 않도록 하는 것이 목적이며, 위임 객체를 감추는 ①과 다르다.\n구분: 위임을 감추면 hide delegate, 불필요한 중간 위임을 제거하면 remove middle man, 이름을 바꾸면 rename method, 하위 타입 변환을 감추면 encapsulate downcast다."
   }
 ]
