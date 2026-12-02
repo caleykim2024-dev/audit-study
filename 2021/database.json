@@ -307,8 +307,8 @@
   {
     "id": "2021년 제22회 데이터베이스-65",
     "deck": "2021년 제22회 데이터베이스",
-    "question": "다음의 두 릴레이션 직원(EMP), 부서(DEPT)의 CREATE TABLE 문에 포함될 참조무결성 조치에 대한 설명으로 옳지 않은 것은? EMP(ENO, Name, Super_ENO, E_DNO)",
-    "given": "FOREIGN KEY (Super_ENO) REFERENCES EMP(ENO)\nON DELETE SET NULL\nON UPDATE CASCADE FOREIGN KEY (E_DNO) REFERENCES DEPT(DNO)\nON DELETE SET DEFAULT\nON UPDATE CASCADE DEPT(DNO, Dname, Mgr_ENO) FOREIGN KEY (Mgr_ENO) REFERENCES EMP(ENO)\nON DELETE SET DEFAULT\nON UPDATE CASCADE",
+    "question": "다음의 두 릴레이션 직원(EMP), 부서(DEPT)의 CREATE TABLE 문에 포함될 참조무결성 조치에 대한 설명으로 옳지 않은 것은?",
+    "given": "EMP(ENO, Name, Super_ENO, E_DNO)\n  FOREIGN KEY (Super_ENO) REFERENCES EMP(ENO)\n    ON DELETE SET NULL\n    ON UPDATE CASCADE\n  FOREIGN KEY (E_DNO) REFERENCES DEPT(DNO)\n    ON DELETE SET DEFAULT\n    ON UPDATE CASCADE\n\nDEPT(DNO, Dname, Mgr_ENO)\n  FOREIGN KEY (Mgr_ENO) REFERENCES EMP(ENO)\n    ON DELETE SET DEFAULT\n    ON UPDATE CASCADE",
     "givenFormat": "code",
     "choices": [
       "직원의 소속 부서가 삭제되면 해당 직원은 디폴트 부서로 배치된다.",
@@ -606,7 +606,7 @@
     "choices": [
       "15",
       "0.5",
-      "(그림/수식 보기)",
+      "√31",
       "13"
     ],
     "answer": 2,
