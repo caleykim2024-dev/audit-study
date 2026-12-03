@@ -16,7 +16,8 @@
   {
     "id": "2022년 제23회 데이터베이스-52",
     "deck": "2022년 제23회 데이터베이스",
-    "question": "다음은 관계 데이터 모델에서의 주요 제약조건 네 가지를 나타낸다. 릴레이션에 대한 투플 삽입 연산이 발생할 경우 위배될 수 있는 제약조건들을 모두 나열한 것은?\n\n가. 도메인 제약조건(domain constraint)\n나. 키 제약조건(key constraint)\n다. 엔티티 무결성 제약조건(entity integrity constraint)\n라. 참조 무결성 제약조건(referential integrity constraint)",
+    "question": "다음은 관계 데이터 모델에서의 주요 제약조건 네 가지를 나타낸다. 릴레이션에 대한 투플 삽입 연산이 발생할 경우 위배될 수 있는 제약조건들을 모두 나열한 것은?",
+    "given": "가. 도메인 제약조건(domain constraint)\n나. 키 제약조건(key constraint)\n다. 엔티티 무결성 제약조건(entity integrity constraint)\n라. 참조 무결성 제약조건(referential integrity constraint)",
     "choices": [
       "가, 나",
       "가, 다, 라",
@@ -268,7 +269,9 @@
   {
     "id": "2022년 제23회 데이터베이스-58",
     "deck": "2022년 제23회 데이터베이스",
-    "question": "아래 country와 city 테이블에 SQL 질의를 실행했을 때, 결과 테이블의 차수(degree)와 카디널리티(cardinality)는?\n\n```sql\nSELECT country.country_name, COUNT(city.lat)\nFROM city INNER JOIN country ON city.country_id = country.id\nGROUP BY country.country_name\nHAVING COUNT(city.lat) <= 1;\n```",
+    "question": "아래 country와 city 테이블에 SQL 질의를 실행했을 때, 결과 테이블의 차수(degree)와 카디널리티(cardinality)는?",
+    "given": "SELECT country.country_name, COUNT(city.lat)\nFROM city INNER JOIN country ON city.country_id = country.id\nGROUP BY country.country_name\nHAVING COUNT(city.lat) \u003c= 1;",
+    "givenFormat": "code",
     "tables": [
       {
         "title": "country",
@@ -500,7 +503,8 @@
   {
     "id": "2022년 제23회 데이터베이스-60",
     "deck": "2022년 제23회 데이터베이스",
-    "question": "어떤 스포츠클럽의 개체-관계 모델에서 회원(MEMBER) 개체와 로커(LOCKER) 개체 간에 1:1 관계가 성립한다. 회원에게는 로커가 필수적으로 배정되지만, 로커는 회원이 배정되지 않을 수도 있다. 이 개체-관계 모델 의 두 개체는 각각 회원 테이블과 로커 테이블로 매 핑이 되고, 회원 테이블의 기본키는 MID, 로커 테이 블의 기본키는 LID이다. 두 테이블을 정의하기 위한 SQL DDL문에 대한 설명으로 가장 적절한 것은?\n\n가. CREATE TABLE MEMBER 정의문 안에 LID를 외래키로 정의한다.\n나. CREATE TABLE LOCKER 정의문 안에 MID를 외래키로 정의한다.\n다. 두 개체의 1:1 관계를 표현하기 위해 외래키로 정의된 속성에 대한 열 제약조건을 NULL로 정의한다.\n라. 두 개체의 1:1 관계를 표현하기 위해 외래키로 정의된 속성에 대한 열 제약조건을 NOT NULL로 정의한다.",
+    "question": "어떤 스포츠클럽의 개체-관계 모델에서 회원(MEMBER) 개체와 로커(LOCKER) 개체 간에 1:1 관계가 성립한다. 회원에게는 로커가 필수적으로 배정되지만, 로커는 회원이 배정되지 않을 수도 있다. 이 개체-관계 모델 의 두 개체는 각각 회원 테이블과 로커 테이블로 매 핑이 되고, 회원 테이블의 기본키는 MID, 로커 테이 블의 기본키는 LID이다. 두 테이블을 정의하기 위한 SQL DDL문에 대한 설명으로 가장 적절한 것은?",
+    "given": "가. CREATE TABLE MEMBER 정의문 안에 LID를 외래키로 정의한다.\n나. CREATE TABLE LOCKER 정의문 안에 MID를 외래키로 정의한다.\n다. 두 개체의 1:1 관계를 표현하기 위해 외래키로 정의된 속성에 대한 열 제약조건을 NULL로 정의한다.\n라. 두 개체의 1:1 관계를 표현하기 위해 외래키로 정의된 속성에 대한 열 제약조건을 NOT NULL로 정의한다.",
     "choices": [
       "가, 다",
       "가, 라",
@@ -513,7 +517,9 @@
   {
     "id": "2022년 제23회 데이터베이스-61",
     "deck": "2022년 제23회 데이터베이스",
-    "question": "아래 ENROL 테이블에 SQL 질의를 실행했을 때, 결과의 세 번째 행은? SNO는 학번, CNO는 과목번호, GRADE는 성적을 뜻한다.\n\n```sql\nSELECT CNO, SNO\nFROM ENROL\nORDER BY CNO DESC, GRADE ASC;\n```",
+    "question": "아래 ENROL 테이블에 SQL 질의를 실행했을 때, 결과의 세 번째 행은? SNO는 학번, CNO는 과목번호, GRADE는 성적을 뜻한다.",
+    "given": "SELECT CNO, SNO\nFROM ENROL\nORDER BY CNO DESC, GRADE ASC;",
+    "givenFormat": "code",
     "table": [
       [
         "SNO",
@@ -586,7 +592,8 @@
   {
     "id": "2022년 제23회 데이터베이스-63",
     "deck": "2022년 제23회 데이터베이스",
-    "question": "다음은 검사시점 회복(checkpoint recovery) 기법에서 진행되는 주요 작업들을 설명한 것이다. 적용 순서가 시간 순으로 옳게 나열된 것은?\n\n가. REDO-list에 있는 트랜잭션에 대해 REDO 연산을 수행한다.\n나. <T, Commit> 로그 레코드를 만나면 트랜잭션 T를 UNDO-list에서 삭제하고 REDO-list에 첨가한다.\n다. 변경된 데이터 버퍼 블록을 전부 디스크로 출력시킨다.\n라. UNDO-list에 있는 모든 트랜잭션들에 대해 UNDO 연산을 수행한다.",
+    "question": "다음은 검사시점 회복(checkpoint recovery) 기법에서 진행되는 주요 작업들을 설명한 것이다. 적용 순서가 시간 순으로 옳게 나열된 것은?",
+    "given": "가. REDO-list에 있는 트랜잭션에 대해 REDO 연산을 수행한다.\n나. <T, Commit> 로그 레코드를 만나면 트랜잭션 T를 UNDO-list에서 삭제하고 REDO-list에 첨가한다.\n다. 변경된 데이터 버퍼 블록을 전부 디스크로 출력시킨다.\n라. UNDO-list에 있는 모든 트랜잭션들에 대해 UNDO 연산을 수행한다.",
     "choices": [
       "나, 가, 라, 다",
       "나, 라, 가, 다",
@@ -709,6 +716,7 @@
         ]
       }
     ],
+    "choiceFormat": "code",
     "choices": [
       "SELECT ... FROM ENROL INNER JOIN STUDENT ON ENROL.SNO = STUDENT.SNO;",
       "SELECT ... FROM STUDENT LEFT OUTER JOIN ENROL ON STUDENT.SNO = ENROL.SNO;",
@@ -716,7 +724,7 @@
       "SELECT ... FROM STUDENT RIGHT OUTER JOIN ENROL ON STUDENT.SNO = ENROL.SNO;"
     ],
     "answer": 2,
-    "explanation": "수강 이력이 없는 Hong이 COURSE를 NULL로 달고 결과에 나타났으므로 STUDENT 쪽을 전부 남기는 조인이어야 한다. STUDENT가 왼쪽에 있는 LEFT OUTER JOIN인 ②가 정답이다. ①은 Hong이 빠지고, ③·④는 ENROL 쪽을 보존하므로 Hong 행이 생기지 않는다."
+    "explanation": "수강 이력이 없는 Hong이 COURSE를 NULL로 달고 결과에 나타났으므로 STUDENT 쪽을 전부 남기는 조인이어야 한다. STUDENT가 왼쪽에 있는 LEFT OUTER JOIN인 ②가 정답이다.\n①은 Hong이 빠지고, ③·④는 ENROL 쪽을 보존하므로 Hong 행이 생기지 않는다."
   },
   {
     "id": "2022년 제23회 데이터베이스-65",
@@ -734,7 +742,8 @@
   {
     "id": "2022년 제23회 데이터베이스-66",
     "deck": "2022년 제23회 데이터베이스",
-    "question": "다음은 데이터베이스 회복(recovery) 기법의 지연 갱신(deferred update)과 즉시 갱신(immediate update)에 대한 설명이다. 다음 설명 중에서 옳은 것을 모두 고른 것은?\n\n가. 지연 갱신에서는 완료(commit) 이전에 실패한 트랜잭션의 경우 UNDO가 필요하지 않다.\n나. 즉시 갱신은 완료 이후 UNDO와 REDO가 필요하지 않기 때문에 NO-UNDO/NO-REDO 알고리즘으로 알려져 있다.\n다. 즉시 갱신에서는 완료 이전에 실패한 트랜잭션의 경우 UNDO를 수행해야 한다.\n라. 지연 갱신에서는 완료된 트랜잭션에 대해서도 로그를 사용하여 REDO를 수행해야 할 수 있다.",
+    "question": "다음은 데이터베이스 회복(recovery) 기법의 지연 갱신(deferred update)과 즉시 갱신(immediate update)에 대한 설명이다. 다음 설명 중에서 옳은 것을 모두 고른 것은?",
+    "given": "가. 지연 갱신에서는 완료(commit) 이전에 실패한 트랜잭션의 경우 UNDO가 필요하지 않다.\n나. 즉시 갱신은 완료 이후 UNDO와 REDO가 필요하지 않기 때문에 NO-UNDO/NO-REDO 알고리즘으로 알려져 있다.\n다. 즉시 갱신에서는 완료 이전에 실패한 트랜잭션의 경우 UNDO를 수행해야 한다.\n라. 지연 갱신에서는 완료된 트랜잭션에 대해서도 로그를 사용하여 REDO를 수행해야 할 수 있다.",
     "choices": [
       "다, 라",
       "나, 라",
