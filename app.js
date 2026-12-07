@@ -158,7 +158,7 @@ function loadLocal(){
   }catch(_){}
   return defaultState();
 }
-function save(){S.updatedAt=Date.now();localStorage.setItem(LS_STATE,JSON.stringify(S));schedulePush();}
+function save(){S.updatedAt=Date.now();localStorage.setItem(LS_STATE,JSON.stringify(S));if(syncOn())localStorage.setItem(LS_STATE+'.pending','1');schedulePush();}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 // 아직 한 문제도 풀지 않은 '빈' 상태인지
 function isPristine(s){
@@ -275,34 +275,65 @@ const hdr=()=>{const h={apikey:cfg.key,'Content-Type':'application/json'};
   // 예전 anon key(eyJ…)는 Authorization에도 보내고, 새 publishable key(sb_…)는 apikey로만 보낸다
   if(!cfg.key.startsWith('sb_'))h.Authorization='Bearer '+cfg.key;return h;};
 function setSync(s){syncStatus=s;const el=document.getElementById('sync');if(el){el.textContent=syncText();el.className='sync'+(s==='err'?' err':'');}}
-function syncText(){return !syncOn()?'이 기기에만 저장 중':syncStatus==='err'?'동기화 실패 (주소·키 확인)':syncStatus==='missing'?'기록 없음 (주소·코드 확인)':syncStatus==='ok'?'동기화됨':'동기화 중…';}
+function syncText(){return !syncOn()?'이 기기에만 저장 중':syncStatus==='err'?'동기화 실패 · 이 기기에 저장됨 (재시도 예정)':syncStatus==='missing'?'서버에 기록 없음':syncStatus==='ok'?'동기화됨':'동기화 중…';}
+let pushing=false;
+const hasPending=()=>localStorage.getItem(LS_STATE+'.pending')==='1';
+function backupLocal(){
+  if(!isPristine(S))localStorage.setItem(LS_STATE+'.backup.'+Date.now(),JSON.stringify(S));
+}
+// Store compressed JSON in the existing data column; old uncompressed records remain readable.
+async function encodeSyncData(snapshot){
+  if(typeof CompressionStream==='undefined'||typeof DecompressionStream==='undefined')return JSON.parse(snapshot);
+  const stream=new Blob([snapshot]).stream().pipeThrough(new CompressionStream('gzip'));
+  const bytes=new Uint8Array(await new Response(stream).arrayBuffer());
+  let binary='';
+  for(let i=0;i<bytes.length;i+=8192)binary+=String.fromCharCode(...bytes.subarray(i,i+8192));
+  const packed={format:'quiz-gzip-base64-v1',payload:btoa(binary)};
+  return JSON.stringify(packed).length<snapshot.length?packed:JSON.parse(snapshot);
+}
+async function decodeSyncData(data){
+  if(!data||data.format!=='quiz-gzip-base64-v1')return data;
+  if(typeof DecompressionStream==='undefined')throw new Error('이 브라우저는 압축된 동기화 기록을 읽을 수 없습니다.');
+  const binary=atob(data.payload), bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const result=JSON.parse(await new Response(stream).text());
+  if(!result||typeof result!=='object'||Array.isArray(result))throw new Error('동기화 기록 형식 오류');
+  return result;
+}
 async function pull(){
   if(!syncOn())return false;
+  if(hasPending()||pushing){schedulePush(0);return false;}
   try{
     const r=await fetch(base()+'?id=eq.'+encodeURIComponent(cfg.code)+'&select=data',{headers:hdr()});
-    if(!r.ok)throw new Error(r.status);
-    const rows=await r.json();
-    if(!rows[0]){setSync('missing');return false;}
-    const d=rows[0].data;
-    if(!d){setSync('missing');return false;}
-    const remote=migrate(d), rEmpty=isPristine(remote), lEmpty=isPristine(S);
-    if(rEmpty){setSync('missing');return false;}
-    setSync('ok');
-    // 이 기기에 푼 기록이 없고 서버에는 있으면 → 항상 서버 기록을 받아온다
-    if(lEmpty&&!rEmpty){S=remote;localStorage.setItem(LS_STATE,JSON.stringify(S));return true;}
-    if(d.updatedAt>S.updatedAt){S=remote;localStorage.setItem(LS_STATE,JSON.stringify(S));return true;}
-    return false;
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    const rows=await r.json(), d=await decodeSyncData(rows[0]?.data);
+    // A local save during the request must never be replaced by its response.
+    if(hasPending()||pushing){schedulePush(0);return false;}
+    if(!d||isPristine(migrate(d))){setSync('missing');return false;}
+    const remote=migrate(d);
+    if(isPristine(S)||d.updatedAt>S.updatedAt){
+      backupLocal();
+      localStorage.setItem(LS_STATE,JSON.stringify(remote));
+      S=remote;setSync('ok');return true;
+    }
+    setSync('ok');return false;
   }catch(_){setSync('err');return false;}
 }
 async function push(){
-  if(!syncOn())return;
+  if(!syncOn()||pushing||!hasPending())return;
+  pushing=true;setSync('');
+  const snapshot=JSON.stringify(S), target=base(), code=cfg.code, headers=hdr();
   try{
-    const r=await fetch(base(),{method:'POST',headers:{...hdr(),Prefer:'resolution=merge-duplicates'},body:JSON.stringify({id:cfg.code,data:S})});
-    if(!r.ok)throw new Error(r.status); setSync('ok');
-  }catch(_){setSync('err');}
+    const data=await encodeSyncData(snapshot);
+    const r=await fetch(target,{method:'POST',headers:{...headers,Prefer:'resolution=merge-duplicates'},body:JSON.stringify({id:code,data})});
+    if(!r.ok)throw new Error('HTTP '+r.status);
+    if(target===base()&&code===cfg.code&&snapshot===JSON.stringify(S)){
+      localStorage.removeItem(LS_STATE+'.pending');setSync('ok');
+    }else{setSync('');schedulePush(0);}
+  }catch(_){setSync('err');schedulePush(10000);}
+  finally{pushing=false;}
 }
-function schedulePush(){if(!syncOn())return;clearTimeout(pushTimer);pushTimer=setTimeout(push,700);}
-
+function schedulePush(delay=700){if(!syncOn())return;clearTimeout(pushTimer);pushTimer=setTimeout(push,delay);}
 /* ============ 문제/보기/풀이 그림: 연도/{question,answer,explanation}/img/영역-번호.png ============ */
 const LEGACY_EXPL_IMG_DIR='questions/explanation/img/';
 const IMG_EXTS=['png','jpg','jpeg','webp'];
