@@ -90,8 +90,15 @@ function renderArea(){
   window.scrollTo(0,0);
 }
 
-async function copyQuestionRef(button){
-  const q=QB[sess().ids[cur]],value=questionRef(q);
+function copyQuestionRef(button){
+  const q=QB[sess().ids[cur]];
+  return copyText(questionRef(q),button);
+}
+function copyExplanation(button){
+  const content=button.closest('.explanation')?.querySelector('.explanation-content');
+  return copyText(content?.innerText?.trim(),button);
+}
+async function copyText(value,button){
   if(!value)return;
   let copied=false;
   try{
@@ -169,8 +176,8 @@ function renderQuiz(){
   const explContent=explanationHtml(q.explanation);
   const verdict=answered?`<div class="verdict ${ok?'ok':'ng'}">
       <h3>${ok?'정답이에요!':'아쉬워요. 정답은 '+correct.map(i=>(i+1)+'번').join(', ')}</h3>
-      ${explContent||imgSlot?`<section class="explanation" aria-label="해설"><h4>해설</h4>
-      ${EXPL_IMG_POS==='top'?imgSlot:''}${explContent}${EXPL_IMG_POS==='top'?'':imgSlot}</section>`:''}</div>`:'';
+      ${explContent||imgSlot?`<section class="explanation" aria-label="해설"><div class="explanation-header"><h4>해설</h4>${explContent?`<button type="button" class="question-ref explanation-copy" onclick="copyExplanation(this)" title="해설 복사" aria-label="해설 복사"><span>복사</span><span class="copy-icon" aria-hidden="true">&#x29C9;</span></button>`:``}</div>
+      ${EXPL_IMG_POS==='top'?imgSlot:''}<div class="explanation-content">${explContent}</div>${EXPL_IMG_POS==='top'?'':imgSlot}</section>`:''}</div>`:'';
   const last=cur===ss.ids.length-1;
   const footer=answered?`<div class="footer"><div class="row">
       <button class="btn ghost" onclick="retry()">다시 풀기</button>
@@ -229,7 +236,7 @@ function renderSettings(){
 
     <h2>여러 기기에서 기록 같이 쓰기</h2>
     <div class="panel">
-      <p class="help" style="margin-top:0">Supabase 정보를 넣으면 폰·노트북·패드의 기록이 합쳐져요. 세 기기 모두 같은 값을 입력하세요.</p>
+      <p class="help" style="margin-top:0">Supabase 정보를 넣으면 기기 간 기록을 동기화해요. 동시에 여러 기기에서 풀면 기록이 덮어쓰일 수 있으니 동기화 후 다른 기기를 사용하세요.</p>
       <label for="cUrl">Project URL</label><input type="url" id="cUrl" value="${e(cfg.url||'')}" placeholder="https://xxxx.supabase.co">
       <label for="cKey">anon public key</label><input type="password" id="cKey" value="${e(cfg.key||'')}">
       <label for="cCode">동기화 코드 (아이 이름 등 아무거나)</label><input type="text" id="cCode" value="${e(cfg.code||'')}" placeholder="예: minsu">
@@ -242,6 +249,8 @@ function renderSettings(){
       ${syncOn()?`<button class="btn small ghost" style="margin-top:12px" onclick="restoreFromSupabase()">Supabase 기록 다시 가져오기</button>`:''}
     </div>
 
+    <h2>기록 백업</h2>
+    <button class="btn small ghost" onclick="downloadBackup()">현재 기록 파일로 저장</button>
     <h2>기록 지우기</h2>
     <button class="btn danger" onclick="resetAll()">이 기기와 동기화된 모든 기록 삭제</button>`;
   window.scrollTo(0,0);
@@ -350,16 +359,24 @@ async function saveSync(){
   await pull();
   render();
 }
+function downloadBackup(){
+  const blob=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob), link=document.createElement('a');
+  link.href=url;link.download='quiz-backup-'+todayStr()+'.json';link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
 async function restoreFromSupabase(){
   if(!syncOn()){alert('먼저 Supabase 연결 정보를 입력하세요.');return;}
   try{
     const r=await fetch(base()+'?id=eq.'+encodeURIComponent(cfg.code)+'&select=data',{headers:hdr()});
     if(!r.ok)throw new Error('HTTP '+r.status);
-    const rows=await r.json(), remote=rows[0]&&rows[0].data;
+    const rows=await r.json(), remote=await decodeSyncData(rows[0]&&rows[0].data);
+    if(hasPending()||pushing){alert('저장되지 않은 기록이 생겨 가져오기를 중단했어요.');return;}
     if(!remote||isPristine(migrate(remote))){setSync('missing');alert('이 주소와 코드에서 풀이 기록을 찾지 못했어요. Project URL과 동기화 코드를 확인하세요.');return;}
     const ids=Object.keys(remote.stats||{}), count=ids.length, matched=ids.filter(id=>QB[id]).length;
     if(!confirm('Supabase 기록 '+count+'개 중 현재 문제와 일치하는 기록은 '+matched+'개예요. 이 기기의 현재 기록을 백업하고 가져올까요?'))return;
     localStorage.setItem(LS_STATE+'.backup.'+Date.now(),JSON.stringify(S));
+    if(hasPending()||pushing){alert('저장되지 않은 기록이 생겨 가져오기를 중단했어요.');return;}
     S=migrate(remote);localStorage.setItem(LS_STATE,JSON.stringify(S));setSync('ok');render();
     alert('기록을 가져왔어요.');
   }catch(err){setSync('err');alert('기록을 읽지 못했어요: '+err.message);}
@@ -464,9 +481,11 @@ async function init(){
 }
 document.addEventListener('visibilitychange',async()=>{
   if(document.hidden||!S||!ready||!Q.length||view==='settings')return;
+  if(hasPending()){schedulePush(0);return;}
   if(await pull()){
     if(view==='quiz'||view==='result'){const ss=sess();if(!ss.ids.length||cur>=ss.ids.length)routeFromHash();}
     render();
   }
 });
+window.addEventListener('online',()=>{if(hasPending())schedulePush(0);});
 init();
