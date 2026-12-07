@@ -2,7 +2,8 @@
   {
     "id": "2023년 제24회 데이터베이스-51",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "ISO 8000의 데이터 품질 기준 관련하여 다음 괄 호안에 적합한 용어는? ( ) 오류는 데이터가 표준 코드 값 또는 표준도메인 값에 위배될 경우 발생한다.",
+    "question": "ISO 8000의 데이터 품질 기준 관련하여 다음 괄 호안에 적합한 용어는?",
+    "given": "( ) 오류는 데이터가 표준 코드 값 또는 표준도메인 값에 위배될 경우 발생한다.",
     "choices": [
       "충분성",
       "사실성",
@@ -10,7 +11,7 @@
       "필수성"
     ],
     "answer": 3,
-    "explanation": "정답은 ③ 적합성이다. 데이터 값이 표준 코드나 표준 도메인의 허용 범위를 따르는지를 판단하며, 이를 위반하면 적합성 오류가 발생한다. ① 충분성은 제공된 데이터가 사용자의 요구를 충족하기에 충분한지를 보는 기준이므로 코드·도메인 위반과 다르다. ② 사실성은 데이터 값이 실제 사실과 일치하는지를 보는 기준이므로 표준값 준수 여부와 다르다. ④ 필수성은 업무에 필요한 필수 항목의 값이 누락되지 않았는지를 보는 기준이므로 허용되지 않은 값이 입력된 경우와 다르다."
+    "explanation": "정답은 ③ 적합성이다. 데이터 값이 표준 코드나 표준 도메인의 허용 범위를 따르는지를 판단하며, 이를 위반하면 적합성 오류가 발생한다.\n① 충분성은 제공된 데이터가 사용자의 요구를 충족하기에 충분한지를 보는 기준이므로 코드·도메인 위반과 다르다.\n② 사실성은 데이터 값이 실제 사실과 일치하는지를 보는 기준이므로 표준값 준수 여부와 다르다.\n④ 필수성은 업무에 필요한 필수 항목의 값이 누락되지 않았는지를 보는 기준이므로 허용되지 않은 값이 입력된 경우와 다르다."
   },
   {
     "id": "2023년 제24회 데이터베이스-52",
@@ -62,7 +63,7 @@
       "모든 존재 종속(existence dependency)이 약한 개체 타입이 될 필요는 없다."
     ],
     "answer": 3,
-    "explanation": "약한 개체는 식별 관계를 통해서만 존재할 수 있으므로 그 관계에 반드시 전체 참여한다. 따라서 ③이 틀렸다. ①은 약한 개체가 독립적인 키를 갖지 못한다는 뜻이다. ②에서 약한 개체를 소유 개체와 연결하는 관계가 식별 관계다. ④의 존재 종속만으로는 약한 개체가 되지 않는다. 약한 개체는 식별에도 소유 개체의 키가 필요하다."
+    "explanation": "약한 개체는 식별 관계를 통해서만 존재할 수 있으므로 그 관계에 반드시 전체 참여한다. 따라서 ③이 틀렸다.\n①은 약한 개체가 독립적인 키를 갖지 못한다는 뜻이다. ②에서 약한 개체를 소유 개체와 연결하는 관계가 식별 관계다. ④의 존재 종속만으로는 약한 개체가 되지 않는다. 약한 개체는 식별에도 소유 개체의 키가 필요하다."
   },
   {
     "id": "2023년 제24회 데이터베이스-56",
@@ -80,7 +81,8 @@
   {
     "id": "2023년 제24회 데이터베이스-57",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음 뷰(view)의 변경 연산에 대해 적절하게 설 명된 것을 모두 나열한 것은?\n\n가. 두 개 이상의 테이블이 관련되어 정의된 뷰는변경할 수 없다.\n나. DISTINCT, GROUP BY가 사용되어 정의된 뷰는변경할 수 없다.\n다. 기본 테이블의 기본 키를 구성하는 속성이 포함되어있지 않은 뷰는 변경할 수 없다.\n라. 뷰의 열이 상수나 산술 연산자 또는 함수가 사용 된 산술식으로 만들어진 뷰는 변경할 수 없다.",
+    "question": "다음 뷰(view)의 변경 연산에 대해 적절하게 설 명된 것을 모두 나열한 것은?",
+    "given": "가. 두 개 이상의 테이블이 관련되어 정의된 뷰는변경할 수 없다.\n나. DISTINCT, GROUP BY가 사용되어 정의된 뷰는변경할 수 없다.\n다. 기본 테이블의 기본 키를 구성하는 속성이 포함되어있지 않은 뷰는 변경할 수 없다.\n라. 뷰의 열이 상수나 산술 연산자 또는 함수가 사용 된 산술식으로 만들어진 뷰는 변경할 수 없다.",
     "choices": [
       "가, 다, 라",
       "나, 다, 라",
@@ -104,7 +106,7 @@
       "XZ → YZ 이면 임의의 Z에 대해 X → Y"
     ],
     "answer": 4,
-    "explanation": "④는 성립하지 않는다. XZ→YZ에서 Z를 양변에서 제거해 X→Y를 추론할 수는 없다. 예를 들어 Z→Y이고 X→Y가 아니어도 XZ→YZ는 성립한다. ①은 X가 Y를 포함하면 성립하는 반사 규칙, ②는 X→YZ에서 각 부분을 분리하는 분해 규칙, ③은 양변에 Z를 더하는 증가 규칙이므로 항상 성립한다."
+    "explanation": "④는 성립하지 않는다. XZ→YZ에서 Z를 양변에서 제거해 X→Y를 추론할 수는 없다. 예를 들어 Z→Y이고 X→Y가 아니어도 XZ→YZ는 성립한다.\n①은 X가 Y를 포함하면 성립하는 반사 규칙, ②는 X→YZ에서 각 부분을 분리하는 분해 규칙, ③은 양변에 Z를 더하는 증가 규칙이므로 항상 성립한다."
   },
   {
     "id": "2023년 제24회 데이터베이스-59",
@@ -221,12 +223,14 @@
       "A ⋃+ B (외부 합집합)"
     ],
     "answer": 2,
-    "explanation": "결과 C에는 B와 짝이 없는 A의 튜플(p3, q1, r2)이 NULL을 채운 채 남아 있으므로 ② 외부 조인이다. ① 자연 조인은 짝이 없는 행을 버린다. ③ 세미 조인은 조인에 성공한 A의 행과 속성만 반환하므로 S 열이 생기지 않는다. ④ 외부 합집합은 두 릴레이션의 속성을 맞춰 튜플을 합치는 연산으로, 공통 Q·R 값에 따라 행을 결합하는 조인이 아니다."
+    "explanation": "결과 C에는 B와 짝이 없는 A의 튜플(p3, q1, r2)이 NULL을 채운 채 남아 있으므로 ② 외부 조인이다.\n① 자연 조인은 짝이 없는 행을 버린다.\n③ 세미 조인은 조인에 성공한 A의 행과 속성만 반환하므로 S 열이 생기지 않는다.\n④ 외부 합집합은 두 릴레이션의 속성을 맞춰 튜플을 합치는 연산으로, 공통 Q·R 값에 따라 행을 결합하는 조인이 아니다."
   },
   {
     "id": "2023년 제24회 데이터베이스-60",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "EMPLOYEE 테이블의 Dno 열에 대해 다음과 같은 참조 무결성이 선언되었다고 할 때, 이와 관련된 설명으로 옳은 것은?\n\n```sql\nCONSTRAINT EmpDeptFK FOREIGN KEY(Dno) REFERENCES DEPARTMENT(Dnumber)\nON DELETE SET DEFAULT\nON UPDATE CASCADE\n```",
+    "question": "EMPLOYEE 테이블의 Dno 열에 대해 다음과 같은 참조 무결성이 선언되었다고 할 때, 이와 관련된 설명으로 옳은 것은?",
+    "given": "CONSTRAINT EmpDeptFK FOREIGN KEY(Dno) REFERENCES DEPARTMENT(Dnumber)\nON DELETE SET DEFAULT\nON UPDATE CASCADE",
+    "givenFormat": "code",
     "choices": [
       "EMPLOYEE 테이블의 Dno 값이 삭제되면 DEPARTMENT 의 Dnumber 값은 디폴트 값으로 설정된다.",
       "EMPLOYEE 테이블의 Dno 값이 갱신되면 DEPARTMENT 의 Dnumber 값도 그 값으로 갱신된다.",
@@ -234,12 +238,13 @@
       "DEPARTMENT의 Dnumber 값이 갱신되면 EMPLOYEE 테이블의 Dno 값도 그 값으로 갱신된다."
     ],
     "answer": 4,
-    "explanation": "참조 무결성 옵션은 부모(DEPARTMENT) 쪽이 변할 때 자식(EMPLOYEE)을 어떻게 할지 정한다. ON UPDATE CASCADE이므로 DEPARTMENT.Dnumber가 갱신되면 EMPLOYEE.Dno도 따라 갱신된다. ③은 ON DELETE가 SET DEFAULT이므로 NULL이 아니라 디폴트 값이 되며, ①②는 부모와 자식을 거꾸로 설명했다."
+    "explanation": "참조 무결성 옵션은 부모(DEPARTMENT) 쪽이 변할 때 자식(EMPLOYEE)을 어떻게 할지 정한다. ON UPDATE CASCADE이므로 DEPARTMENT.Dnumber가 갱신되면 EMPLOYEE.Dno도 따라 갱신된다.\n③은 ON DELETE가 SET DEFAULT이므로 NULL이 아니라 디폴트 값이 되며, ①②는 부모와 자식을 거꾸로 설명했다."
   },
   {
     "id": "2023년 제24회 데이터베이스-61",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음과 같은 함수 종속을 가진 릴레이션 R을 BCNF로 정규화한 결과로 옳은 것은? (단, 아래 지문에서 밑줄친 열은 기본키, 이탤릭체는 외래 키를 의미한다.) R(A, B, C, D) 함수종속: A→(B, C, D), B→(A, C, D), D→C",
+    "question": "다음과 같은 함수 종속을 가진 릴레이션 R을 BCNF로 정규화한 결과로 옳은 것은? (단, 아래 지문에서 밑줄친 열은 기본키, 이탤릭체는 외래 키를 의미한다.)",
+    "given": "R(A, B, C, D) 함수종속: A→(B, C, D), B→(A, C, D), D→C",
     "choices": [
       "R1(A, B, D), R2(D, C)",
       "R1(A, B, C), R2(C, D)",
@@ -247,7 +252,7 @@
       "R1(A, C, D), R2(B, A)"
     ],
     "answer": 1,
-    "explanation": "후보키는 A와 B이고 D→C에서 D는 수퍼키가 아니므로 BCNF를 위반한다. ①처럼 R1(A, B, D)와 R2(D, C)로 분해하면 위반 종속을 따로 보존하면서 두 릴레이션이 BCNF를 만족한다. ②는 R1(A, B, C)에 A↔B 관계가 있더라도 R2(C, D)에서 D→C를 다룰 수 있지만 공통 속성 C가 어느 쪽의 키도 아니어서 무손실 분해가 보장되지 않는다. ③은 D→C가 어느 릴레이션에도 직접 보존되지 않는다. ④는 R1(A, C, D)에 D→C 위반이 남는다."
+    "explanation": "후보키는 A와 B이고 D→C에서 D는 수퍼키가 아니므로 BCNF를 위반한다. ①처럼 R1(A, B, D)와 R2(D, C)로 분해하면 위반 종속을 따로 보존하면서 두 릴레이션이 BCNF를 만족한다.\n②는 R1(A, B, C)에 A↔B 관계가 있더라도 R2(C, D)에서 D→C를 다룰 수 있지만 공통 속성 C가 어느 쪽의 키도 아니어서 무손실 분해가 보장되지 않는다.\n③은 D→C가 어느 릴레이션에도 직접 보존되지 않는다.\n④는 R1(A, C, D)에 D→C 위반이 남는다."
   },
   {
     "id": "2023년 제24회 데이터베이스-62",
@@ -255,6 +260,7 @@
     "question": "다음 Sailors, Boats, Reserves 3개의 릴레이션에 서 질의 “color가 'red'인 Boat와 'green'인 Boat를 모두 reserve한 Sailor의 sname을 검색하 라.”를 SQL로 나타낸 문장으로 옳은 것은? (단, Sailors, Boats, Reserves 릴레이션 각각의 기 본 키는 sid, bid, (sid, bid)이다.)",
     "given": "Sailors(sid, sname, rating, age) Boats(bid, bname, color) Reserves(sid, bid, day)",
     "givenFormat": "code",
+    "choiceFormat": "code",
     "choices": [
       "SELECT S.sname\nFROM Sailors S, Reserves R, Boats B\nWHERE S.sid = R.sid\n  AND R.bid = B.bid\n  AND (B.color = 'red'\n  OR B.color = 'green');",
       "SELECT S.sname\nFROM Sailors S, Reserves R, Boats B\nWHERE S.sid = R.sid\n  AND R.bid = B.bid\n  AND (B.color = 'red'\n  AND B.color = 'green');",
@@ -262,12 +268,14 @@
       "SELECT S.sname\nFROM Sailors S, Reserves R, Boats B\nWHERE S.sid = R.sid\n  AND R.bid = B.bid\n  AND B.color = 'red'\nUNION SELECT S2.sname\nFROM Sailors S2, Boats B2, Reserves R2\nWHERE S2.sid = R2.sid\n  AND R2.bid = B2.bid\n  AND B2.color = 'green';"
     ],
     "answer": 3,
-    "explanation": "'red 보트와 green 보트를 모두' 예약한 선원을 찾으려면 같은 sid에 대해 Reserves·Boats를 두 벌(R1·B1, R2·B2) 조인해 각각 red와 green 조건을 걸어야 한다. ①은 둘 중 하나(OR), ②는 한 행의 color가 동시에 red이자 green이어야 해 결과가 항상 공집합, ④는 합집합이라 '둘 다'가 아니다."
+    "explanation": "'red 보트와 green 보트를 모두' 예약한 선원을 찾으려면 같은 sid에 대해 Reserves·Boats를 두 벌(R1·B1, R2·B2) 조인해 각각 red와 green 조건을 걸어야 한다.\n①은 둘 중 하나(OR), ②는 한 행의 color가 동시에 red이자 green이어야 해 결과가 항상 공집합, ④는 합집합이라 '둘 다'가 아니다."
   },
   {
     "id": "2023년 제24회 데이터베이스-63",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음 STUDENT(학생)와 ENROLL(수강) 릴레이션에서 “Cno가 ‘C413’인 과목을 수강한 학생의 Sname, Dept와 수강의 Grade를 검색하라.”는 질의를 SQL 로 나타낸 문장으로 옳은 것은? (단, STUDENT와 ENROLL 릴레이션 각각의 기본 키는 Sno, (Sno, Cno)이다.) STUDENT(Sno, Sname, Year, Dept) ENROLL(Sno, Cno, Grade)",
+    "question": "다음 STUDENT(학생)와 ENROLL(수강) 릴레이션에서 “Cno가 ‘C413’인 과목을 수강한 학생의 Sname, Dept와 수강의 Grade를 검색하라.”는 질의를 SQL 로 나타낸 문장으로 옳은 것은? (단, STUDENT와 ENROLL 릴레이션 각각의 기본 키는 Sno, (Sno, Cno)이다.)",
+    "given": "STUDENT(Sno, Sname, Year, Dept) ENROLL(Sno, Cno, Grade)",
+    "choiceFormat": "code",
     "choices": [
       "SELECT Sname, Dept, Grade\nFROM STUDENT JOIN ENROLL WITH(Sno)\nWHERE ENROLL.Cno = 'C413';",
       "SELECT Sname, Dept, Grade\nFROM STUDENT NATURAL JOIN ENROLL USING(Sno)\nWHERE ENROLL.Cno = 'C413';",
@@ -293,7 +301,9 @@
   {
     "id": "2023년 제24회 데이터베이스-65",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음은 릴레이션 EMPLOYEE와 DEPENDENT를 생성 하는 데이터 정의문이다. 두 릴레이션에 대해 “자신의 부양가족과 이름이 같은 직원의 이름 (Name)을 출력하라”를 처리하는 SQL 질의를 모 두 나열한 것은?\n\n```sql\nCREATE TABLE EMPLOYEE ( Name VARCHAR(15) NOT NULL, Ssn CHAR(9) NOT NULL, PRIMARY KEY (Ssn) );\nCREATE TABLE DEPENDENT ( Essn CHAR(9) NOT NULL, Name VARCHAR(15) NOT NULL, PRIMARY KEY(Essn, Name), FOREIGN KEY(Essn) REFERENCES EMPLOYEE(Ssn) );\n\n\n가. SELECT E.Name\nFROM EMPLOYEE AS E\nWHERE E.Ssn IN (SELECT Essn\nFROM DEPENDENT AS D\nWHERE E.Name=D.Name );\n\n\n나.  SELECT E.Name\nFROM EMPLOYEE AS E\nWHERE EXISTS (SELECT *\nFROM DEPENDENT AS D\nWHERE E.Ssn=D.Essn\n  AND E.Name=D.Name );\n\n\n다.   SELECT E.Name\nFROM EMPLOYEE AS E, DEPENDENT AS D\nWHERE E.Ssn=D.Essn\n  AND E.Name=D.Name;\n```",
+    "question": "다음은 릴레이션 EMPLOYEE와 DEPENDENT를 생성 하는 데이터 정의문이다. 두 릴레이션에 대해 “자신의 부양가족과 이름이 같은 직원의 이름 (Name)을 출력하라”를 처리하는 SQL 질의를 모 두 나열한 것은?",
+    "given": "CREATE TABLE EMPLOYEE ( Name VARCHAR(15) NOT NULL, Ssn CHAR(9) NOT NULL, PRIMARY KEY (Ssn) );\nCREATE TABLE DEPENDENT ( Essn CHAR(9) NOT NULL, Name VARCHAR(15) NOT NULL, PRIMARY KEY(Essn, Name), FOREIGN KEY(Essn) REFERENCES EMPLOYEE(Ssn) );\n\n\n가. SELECT E.Name\nFROM EMPLOYEE AS E\nWHERE E.Ssn IN (SELECT Essn\nFROM DEPENDENT AS D\nWHERE E.Name=D.Name );\n\n\n나.  SELECT E.Name\nFROM EMPLOYEE AS E\nWHERE EXISTS (SELECT *\nFROM DEPENDENT AS D\nWHERE E.Ssn=D.Essn\n  AND E.Name=D.Name );\n\n\n다.   SELECT E.Name\nFROM EMPLOYEE AS E, DEPENDENT AS D\nWHERE E.Ssn=D.Essn\n  AND E.Name=D.Name;",
+    "givenFormat": "code",
     "choices": [
       "가, 나",
       "가, 다",
@@ -306,7 +316,9 @@
   {
     "id": "2023년 제24회 데이터베이스-66",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음 그림은 트랜잭션의 동시성 제어에서 격리 성(isolation)을 나타내는 예로써, 트랜잭션 T1, T2가 ➀~➄ 순서대로 수행할 때 생길 수 있 는 현상으로 가장 적절한 것은? T1 T2\n\n```sql\n➀ SELECT 도시, COUNT(*)\nFROM 고객\nGROUP BY 도시; ➁ INSERT INTO 고객 (고객번호, 이름, 도시, 나이)\nVALUES (3, ‘김민재’, ‘통영’, 27); ➂ COMMIT; ➃ SELECT 나이, COUNT(*)\nFROM 고객\nGROUP BY 나이; ➄ COMMIT;\n```",
+    "question": "다음 그림은 트랜잭션의 동시성 제어에서 격리 성(isolation)을 나타내는 예로써, 트랜잭션 T1, T2가 ➀~➄ 순서대로 수행할 때 생길 수 있 는 현상으로 가장 적절한 것은? T1 T2",
+    "given": "➀ SELECT 도시, COUNT(*)\nFROM 고객\nGROUP BY 도시; ➁ INSERT INTO 고객 (고객번호, 이름, 도시, 나이)\nVALUES (3, ‘김민재’, ‘통영’, 27); ➂ COMMIT; ➃ SELECT 나이, COUNT(*)\nFROM 고객\nGROUP BY 나이; ➄ COMMIT;",
+    "givenFormat": "code",
     "choices": [
       "오손 데이터 읽기(dirty read)",
       "유령 데이터 읽기(phantom read)",
@@ -314,12 +326,13 @@
       "직렬 데이터 읽기(serializable read)"
     ],
     "answer": 2,
-    "explanation": "출제 의도는 T2가 새 행을 INSERT·COMMIT한 뒤 T1의 조회 결과에 새 행이 나타나는 ② 유령 데이터 읽기다. ① 오손 읽기는 커밋되지 않은 데이터를 읽는 현상인데 여기서는 T2가 먼저 커밋한다. ③ 연쇄 복귀는 미커밋 값을 읽은 트랜잭션까지 함께 취소되는 현상이다. ④ 직렬 가능성은 동시 실행 결과가 어떤 직렬 실행과 동등한 성질이다. 다만 제시된 두 SELECT는 GROUP BY 열이 서로 달라 동일 조건의 재조회가 아니므로, 이 SQL만으로 엄밀한 유령 읽기를 입증하기는 어렵다."
+    "explanation": "출제 의도는 T2가 새 행을 INSERT·COMMIT한 뒤 T1의 조회 결과에 새 행이 나타나는 ② 유령 데이터 읽기다.\n① 오손 읽기는 커밋되지 않은 데이터를 읽는 현상인데 여기서는 T2가 먼저 커밋한다.\n③ 연쇄 복귀는 미커밋 값을 읽은 트랜잭션까지 함께 취소되는 현상이다.\n④ 직렬 가능성은 동시 실행 결과가 어떤 직렬 실행과 동등한 성질이다. 다만 제시된 두 SELECT는 GROUP BY 열이 서로 달라 동일 조건의 재조회가 아니므로, 이 SQL만으로 엄밀한 유령 읽기를 입증하기는 어렵다."
   },
   {
     "id": "2023년 제24회 데이터베이스-67",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "동시성 제어(concurrency control)의 로킹 (locking) 단위에 대한 다음 설명 중 옳은 것 을 모두 나열한 것은?\n\n가. 로킹 단위가 작아지면 동시성(병행) 수준은 낮아진다.\n나. 데이터베이스, 파일, 레코드 등은 로킹 단위가 될 수 있다.\n다. 로킹 단위가 작아지면 일반적으로 로킹 오버헤드가 증가한다.\n라. 한꺼번에 로킹할 수 있는 데이터의 크기를로킹 단위라 한다.",
+    "question": "동시성 제어(concurrency control)의 로킹 (locking) 단위에 대한 다음 설명 중 옳은 것 을 모두 나열한 것은?",
+    "given": "가. 로킹 단위가 작아지면 동시성(병행) 수준은 낮아진다.\n나. 데이터베이스, 파일, 레코드 등은 로킹 단위가 될 수 있다.\n다. 로킹 단위가 작아지면 일반적으로 로킹 오버헤드가 증가한다.\n라. 한꺼번에 로킹할 수 있는 데이터의 크기를로킹 단위라 한다.",
     "choices": [
       "가, 다",
       "가, 나, 라",
@@ -340,12 +353,13 @@
       "로킹이 2단계일 뿐 아니라 모든 로크는 그 트랜잭션이 완료될 때까지 unlock하지 않고 그대로 유지"
     ],
     "answer": 3,
-    "explanation": "③ strict 2PL은 로크를 획득하는 확장 단계와 해제하는 축소 단계를 지키며, 모든 독점 로크를 트랜잭션 완료까지 유지한다. ①은 읽기·쓰기에 로크를 요구하지만 두 단계 제약을 명시하지 않는다. ②는 일반 2PL의 설명으로 독점 로크를 완료까지 유지할 필요는 없다. ④는 공유 로크까지 모두 완료 시점까지 유지하는 rigorous 2PL이다."
+    "explanation": "③ strict 2PL은 로크를 획득하는 확장 단계와 해제하는 축소 단계를 지키며, 모든 독점 로크를 트랜잭션 완료까지 유지한다.\n①은 읽기·쓰기에 로크를 요구하지만 두 단계 제약을 명시하지 않는다.\n②는 일반 2PL의 설명으로 독점 로크를 완료까지 유지할 필요는 없다.\n④는 공유 로크까지 모두 완료 시점까지 유지하는 rigorous 2PL이다."
   },
   {
     "id": "2023년 제24회 데이터베이스-69",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "대표적인 분산 파일 시스템인 HDFS(Hadoop Distributed File System)는 여러 노드(node) 로 구성되어 있다. 다음의 (가), (나)에 들어 갈 노드 이름으로 가장 옳은 것은? ⦁(가)는 메타정보를 관리하며 데이터 블록들이 어느 (나)에 있는지를 유지한다. ⦁(나)는 실제 데이터 블록을 저장하고 클라이언 트에 이를 제공한다. ⦁Secondary (가)는 primary (가)가 고장(fail)일 때를 대비하는 백업 노드이다.",
+    "question": "대표적인 분산 파일 시스템인 HDFS(Hadoop Distributed File System)는 여러 노드(node) 로 구성되어 있다. 다음의 (가), (나)에 들어 갈 노드 이름으로 가장 옳은 것은?",
+    "given": "⦁(가)는 메타정보를 관리하며 데이터 블록들이 어느 (나)에 있는지를 유지한다. ⦁(나)는 실제 데이터 블록을 저장하고 클라이언 트에 이를 제공한다. ⦁Secondary (가)는 primary (가)가 고장(fail)일 때를 대비하는 백업 노드이다.",
     "choices": [
       "(가) master node, (나) data node",
       "(가) name node, (나) data node",
@@ -353,12 +367,14 @@
       "(가) name node, (나) slave node"
     ],
     "answer": 2,
-    "explanation": "메타정보와 블록 위치를 관리하는 (가)는 NameNode, 실제 블록을 저장·제공하는 (나)는 DataNode이므로 ②다. ①의 master node는 역할을 가리키는 일반 표현이지 HDFS의 정확한 노드 이름이 아니다. ③은 두 이름 모두 일반적인 역할 표현이다. ④는 (가)는 맞지만 slave node 대신 DataNode여야 한다. 참고로 Secondary NameNode는 체크포인트를 만드는 노드이지 장애 시 자동으로 대체되는 백업 NameNode는 아니다."
+    "explanation": "메타정보와 블록 위치를 관리하는 (가)는 NameNode, 실제 블록을 저장·제공하는 (나)는 DataNode이므로 ②다. ①의 master node는 역할을 가리키는 일반 표현이지 HDFS의 정확한 노드 이름이 아니다.\n③은 두 이름 모두 일반적인 역할 표현이다.\n④는 (가)는 맞지만 slave node 대신 DataNode여야 한다. 참고로 Secondary NameNode는 체크포인트를 만드는 노드이지 장애 시 자동으로 대체되는 백업 NameNode는 아니다."
   },
   {
     "id": "2023년 제24회 데이터베이스-70",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음 SQL 구문은 테이블 STUDENT에 대한 SELECT 와 UPDATE 권한을 admuser에게 부여하는 기능을 한다. 그런데 이때 권한을 부여받은 admuser가 다른 사용자에게 SELECT나 UPDATE 권한을 다시 부여할 수 있도록 하기 위해서 (가)에 들어갈 구문으로 가장 옳은 것은?\n\n```sql\nGRANT SELECT, UPDATE ON STUDENT TO admuser (가);\n```",
+    "question": "다음 SQL 구문은 테이블 STUDENT에 대한 SELECT 와 UPDATE 권한을 admuser에게 부여하는 기능을 한다. 그런데 이때 권한을 부여받은 admuser가 다른 사용자에게 SELECT나 UPDATE 권한을 다시 부여할 수 있도록 하기 위해서 (가)에 들어갈 구문으로 가장 옳은 것은?",
+    "given": "GRANT SELECT, UPDATE ON STUDENT TO admuser (가);",
+    "givenFormat": "code",
     "choices": [
       "WITH OPTION GRANT",
       "WITH OPTION REGRANT",
@@ -366,7 +382,7 @@
       "WITH REGRANT OPTION"
     ],
     "answer": 3,
-    "explanation": "권한을 받은 사용자가 같은 권한을 다시 부여할 수 있게 하는 정확한 SQL 구문은 ③ WITH GRANT OPTION이다. ① WITH OPTION GRANT는 단어 순서가 다르고, ② WITH OPTION REGRANT와 ④ WITH REGRANT OPTION의 REGRANT는 이 용도의 SQL 키워드가 아니다."
+    "explanation": "권한을 받은 사용자가 같은 권한을 다시 부여할 수 있게 하는 정확한 SQL 구문은 ③ WITH GRANT OPTION이다.\n① WITH OPTION GRANT는 단어 순서가 다르고, ② WITH OPTION REGRANT와 ④ WITH REGRANT OPTION의 REGRANT는 이 용도의 SQL 키워드가 아니다."
   },
   {
     "id": "2023년 제24회 데이터베이스-71",
@@ -379,7 +395,7 @@
       "하나의 릴레이션을 더 작은 조각(단편)으로 나누 고 각 조각을 별개의 릴레이션으로 처리할 때 완 전성, 회복성, 분리성을 보장하는 단편화 투명성 (fragmentation transparency)을 보장해야 한다."
     ],
     "answer": 2,
-    "explanation": "②의 동시 실행 중 일관성 유지는 병행 투명성이다. 장애 투명성은 노드나 통신 장애가 나더라도 시스템이 이를 감추고 회복하는 성질이므로 용어가 잘못 붙었다. ① 위치 투명성은 물리적 저장 위치를 몰라도 접근할 수 있다는 뜻이고, ③ 중복 투명성은 복제본의 존재를 사용자가 의식하지 않아도 된다는 뜻이다. ④ 단편화 투명성은 분할된 데이터가 사용자에게 하나의 논리적 데이터처럼 보이게 하는 성질이다."
+    "explanation": "②의 동시 실행 중 일관성 유지는 병행 투명성이다. 장애 투명성은 노드나 통신 장애가 나더라도 시스템이 이를 감추고 회복하는 성질이므로 용어가 잘못 붙었다.\n① 위치 투명성은 물리적 저장 위치를 몰라도 접근할 수 있다는 뜻이고, ③ 중복 투명성은 복제본의 존재를 사용자가 의식하지 않아도 된다는 뜻이다.\n④ 단편화 투명성은 분할된 데이터가 사용자에게 하나의 논리적 데이터처럼 보이게 하는 성질이다."
   },
   {
     "id": "2023년 제24회 데이터베이스-72",
@@ -405,12 +421,13 @@
       "필터링 기법(filtering technique)"
     ],
     "answer": 3,
-    "explanation": "저장 데이터와 질의 데이터 사이의 유사도를 함수로 직접 계산하는 것은 ③ 매칭 기법이다. ① 랭킹은 계산된 점수로 결과의 순서를 정한다. ② 인덱스는 검색 대상에 빠르게 접근하도록 자료를 조직한다. ④ 필터링은 조건에 맞지 않는 후보를 먼저 제외한다."
+    "explanation": "저장 데이터와 질의 데이터 사이의 유사도를 함수로 직접 계산하는 것은 ③ 매칭 기법이다.\n① 랭킹은 계산된 점수로 결과의 순서를 정한다.\n② 인덱스는 검색 대상에 빠르게 접근하도록 자료를 조직한다.\n④ 필터링은 조건에 맞지 않는 후보를 먼저 제외한다."
   },
   {
     "id": "2023년 제24회 데이터베이스-74",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음 (가)부터 (라)는 관계형 데이터베이스와 NoSQL의 몇 가지 측면을 기술해 놓은 것이다. 이 들 중 관계형 데이터베이스보다 비교적 NoSQL에 가까운 측면을 기술한 것을 모두 선택한 것으로 가장 적절한 것은? (가) 스키마: 스키마가 없거나 변경이 자유롭다. (나) 확장성: 클러스터 환경에 적합하다. (다) 검색기능: 단순한 데이터 검색 기능을 제공한다. (라) 트랜잭션: 일관성 유지를 보장하기 어렵다.",
+    "question": "다음 (가)부터 (라)는 관계형 데이터베이스와 NoSQL의 몇 가지 측면을 기술해 놓은 것이다. 이 들 중 관계형 데이터베이스보다 비교적 NoSQL에 가까운 측면을 기술한 것을 모두 선택한 것으로 가장 적절한 것은?",
+    "given": "(가) 스키마: 스키마가 없거나 변경이 자유롭다.\n(나) 확장성: 클러스터 환경에 적합하다.\n(다) 검색기능: 단순한 데이터 검색 기능을 제공한다.\n(라) 트랜잭션: 일관성 유지를 보장하기 어렵다.",
     "choices": [
       "가, 라",
       "가, 나, 라",
@@ -423,7 +440,8 @@
   {
     "id": "2023년 제24회 데이터베이스-75",
     "deck": "2023년 제24회 데이터베이스",
-    "question": "다음은 k-Means 군집화(k-Means clustering) 알 고리즘에 대한 설명이다. 옳은 것을 모두 나열 한 것은? (가) 초기 중심점 선택에 따라 군집 결과가 달라질 수 있다. (나) 군집 모양이 구형(원형)이 아닐 경우에 다른방법보다 잘 동작한다. (다) 이상치(outlier)를 포함하고 있는 경우 잘동작하지 않는다.",
+    "question": "다음은 k-Means 군집화(k-Means clustering) 알 고리즘에 대한 설명이다. 옳은 것을 모두 나열 한 것은?",
+    "given": "(가) 초기 중심점 선택에 따라 군집 결과가 달라질 수 있다.\n(나) 군집 모양이 구형(원형)이 아닐 경우에 다른방법보다 잘 동작한다.\n(다) 이상치(outlier)를 포함하고 있는 경우 잘동작하지 않는다.",
     "choices": [
       "가, 나",
       "가, 다",
