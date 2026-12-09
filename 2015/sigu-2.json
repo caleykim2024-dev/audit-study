@@ -2,7 +2,8 @@
   {
     "id": "2015년 제16회 시스템 구조-94",
     "deck": "2015년 제16회 시스템 구조",
-    "question": "다음은 SPEC(Standard Performance Evaluation Corporation)의 성능 벤치마크(benchmark)에 대한 특징을 설명한 것이다. 가장 적절한 것은?\n가. 스토리지 솔루션을 제공 할 수 있는 최대 지속 가능한 처리량을 측정하는 데 사용 되는 벤치마크로서 프로토콜에 독립적임.\n나. 벤치마크는 응용 계층에 파일을 제공하는 저장 솔루션의 성능을 측정하고 워크스 테이션 그룹상에서 동작함.",
+    "question": "다음은 SPEC(Standard Performance Evaluation Corporation)의 성능 벤치마크(benchmark)에 대한 특징을 설명한 것이다. 가장 적절한 것은?",
+    "given": "가. 스토리지 솔루션을 제공 할 수 있는 최대 지속 가능한 처리량을 측정하는 데 사용 되는 벤치마크로서 프로토콜에 독립적임.\n나. 벤치마크는 응용 계층에 파일을 제공하는 저장 솔루션의 성능을 측정하고 워크스 테이션 그룹상에서 동작함.",
     "choices": [
       "SPECjms2007",
       "SPECjEnterprise2010",
